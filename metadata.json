@@ -1,0 +1,8 @@
+{
+  "name": "Phaser 4.2 Editor",
+  "description": "Full-featured visual IDE and scene editor for Phaser 4.2+ featuring WYSIWYG scene authoring, Phaser 4 Filters pipeline, Prefabs, Asset Pack & Animations editors, Arcade Physics, TypeScript/ES6 scene compiler, live playtest runtime, and MCP tool bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
